@@ -1,0 +1,86 @@
+[
+  {
+    "url": "http://code.jquery.com/jquery-1.11.0.min.js",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.goliathbank.com:80/?",
+    "depth": 1
+  },
+  {
+    "url": "http://goliathbank.com:80/logo.gif",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://goliathbank.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://netdna.bootstrapcdn.com/bootstrap/3.1.1/css/bootstrap.min.css",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.goliathbank.com:80/?",
+    "depth": 1
+  },
+  {
+    "url": "http://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.goliathbank.com:80/?",
+    "depth": 1
+  },
+  {
+    "url": "http://pagead2.googlesyndication.com/pagead/show_ads.js",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://goliathbank.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.goliathbank.com/assets/url(http:/fonts.googleapis.com/css?family=Open+Sans:400,300,700",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.goliathbank.com/assets/application.css",
+    "depth": 1
+  },
+  {
+    "url": "http://www.goliathbank.com/css/url(http:/fonts.googleapis.com/css?family=Open+Sans:400,300,700",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.goliathbank.com/css/app.css",
+    "depth": 1
+  },
+  {
+    "url": "http://www.goliathbank.com:80/assets/application.css",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.goliathbank.com:80/?",
+    "depth": 1
+  },
+  {
+    "url": "http://www.goliathbank.com:80/assets/logo_small.png",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.goliathbank.com:80/?",
+    "depth": 1
+  },
+  {
+    "url": "https://pagead2.googlesyndication.com/pagead/show_ads.js",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.goliathbank.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "https://twitter.com/share",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://goliathbank.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "https://www.goliathbank.com/assets/barney.png",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "https://www.goliathbank.com/assets/application.css",
+    "depth": 1
+  },
+  {
+    "url": "https://www.goliathbank.com/assets/url(http:/fonts.googleapis.com/css?family=Open+Sans:400,300,700",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "https://www.goliathbank.com/assets/application.css",
+    "depth": 1
+  },
+  {
+    "url": "https://www.goliathbank.com/css/url(http:/fonts.googleapis.com/css?family=Open+Sans:400,300,700",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "https://www.goliathbank.com/css/app.css",
+    "depth": 1
+  }
+]
