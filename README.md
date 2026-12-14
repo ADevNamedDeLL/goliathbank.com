@@ -4,7 +4,7 @@
 
 A preservation-focused reconstruction of the archived Goliath National Bank website associated with the television series *How I Met Your Mother*.
 
-**Click <a href="[https://example.com](https://adevnameddell.github.io/goliathbank.com/)" target="_blank" rel="noopener noreferrer">here</a> to see the site online**
+**Click <a href="https://adevnameddell.github.io/goliathbank.com/" target="_blank" rel="noopener noreferrer">here</a> to see the site online**
 
 This project preserves the November 1, 2020 version of the website as a static site. The aim is to retain the original presentation, content, imagery, navigation, and overall layout while keeping recovered assets available locally where possible.
 
